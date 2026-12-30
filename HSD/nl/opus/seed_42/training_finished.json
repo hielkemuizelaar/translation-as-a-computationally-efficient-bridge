@@ -1,0 +1,6 @@
+{
+  "best_model": "<SHARK_HOME>/giulia-translation/runs/dutch_hsd_paired_grouped_training_v1/HSD/nl/opus/seed_42/selected_model",
+  "best_step": 189,
+  "best_validation_loss": 0.409596711397171,
+  "global_step": 945
+}

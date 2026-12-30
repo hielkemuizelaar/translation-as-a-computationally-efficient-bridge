@@ -1,0 +1,6 @@
+{
+  "best_model": "<SHARK_HOME>/giulia-translation/runs/hsd_nllb_shared_training_v1/HSD/ru/nllb/seed_42/selected_model",
+  "best_step": 783,
+  "best_validation_loss": 0.35539186000823975,
+  "global_step": 3915
+}

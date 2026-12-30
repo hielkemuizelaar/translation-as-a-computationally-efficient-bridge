@@ -1,0 +1,17 @@
+{
+  "train": {
+    "rows": 88349,
+    "texts_over_limit": 5,
+    "max_text_tokens": 781
+  },
+  "validation": {
+    "rows": 10906,
+    "texts_over_limit": 1,
+    "max_text_tokens": 567
+  },
+  "test": {
+    "rows": 11099,
+    "texts_over_limit": 0,
+    "max_text_tokens": 447
+  }
+}

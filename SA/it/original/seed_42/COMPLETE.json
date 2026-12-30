@@ -1,0 +1,25 @@
+{
+  "task": "SA",
+  "language": "it",
+  "condition": "original",
+  "seed": 42,
+  "gpu": "GRID V100S-32Q",
+  "training": {
+    "best_model": "<SHARK_HOME>/giulia-translation/runs/italian_sa_paired_filtered_training_v1/SA/it/original/seed_42/selected_model",
+    "best_step": 7500,
+    "best_validation_loss": 0.6419469118118286,
+    "global_step": 40510
+  },
+  "test_metrics": {
+    "test_loss": 0.6119299530982971,
+    "test_accuracy": 0.7725604826170782,
+    "test_macro_precision": 0.4762257059492281,
+    "test_macro_recall": 0.6721619409062448,
+    "test_macro_f1": 0.5271722497586357,
+    "test_weighted_f1": 0.7991238709251306,
+    "test_runtime": 23.8539,
+    "test_samples_per_second": 674.062,
+    "test_steps_per_second": 42.131
+  },
+  "training_and_evaluation_seconds_this_invocation": 5246.537808810361
+}

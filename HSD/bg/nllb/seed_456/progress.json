@@ -1,0 +1,14 @@
+{
+  "step": 22255,
+  "max_steps": 22255,
+  "epoch": 5.0,
+  "updated_at": 1796750927.4925246,
+  "metrics": {
+    "train_runtime": 2899.7154,
+    "train_samples_per_second": 122.788,
+    "train_steps_per_second": 7.675,
+    "total_flos": 2.3420172815232e+16,
+    "train_loss": 0.3157046355439655,
+    "epoch": 5.0
+  }
+}

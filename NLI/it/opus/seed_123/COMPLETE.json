@@ -1,0 +1,25 @@
+{
+  "task": "NLI",
+  "language": "it",
+  "condition": "opus",
+  "seed": 123,
+  "gpu": "GRID V100S-32Q",
+  "training": {
+    "best_model": "<SHARK_HOME>/giulia-translation/runs/italian_nli_paired_filtered_training_v1/NLI/it/opus/seed_123/selected_model",
+    "best_step": 3486,
+    "best_validation_loss": 0.8276146650314331,
+    "global_step": 8715
+  },
+  "test_metrics": {
+    "test_loss": 0.7951003313064575,
+    "test_accuracy": 0.6525862068965518,
+    "test_macro_precision": 0.6547065242045721,
+    "test_macro_recall": 0.6518033058353573,
+    "test_macro_f1": 0.6512678884460049,
+    "test_weighted_f1": 0.6520147775193371,
+    "test_runtime": 8.5345,
+    "test_samples_per_second": 407.756,
+    "test_steps_per_second": 25.543
+  },
+  "training_and_evaluation_seconds_this_invocation": 1153.0808631181717
+}

@@ -1,0 +1,25 @@
+{
+  "task": "SA",
+  "language": "ch",
+  "condition": "original",
+  "seed": 123,
+  "gpu": "GRID V100S-32Q",
+  "training": {
+    "best_model": "<SHARK_HOME>/giulia-translation/runs/chinese_sa_markerless_paired_training_v1/SA/ch/original/seed_123/selected_model",
+    "best_step": 5500,
+    "best_validation_loss": 0.4335992932319641,
+    "global_step": 28325
+  },
+  "test_metrics": {
+    "test_loss": 0.4317805767059326,
+    "test_accuracy": 0.7935816517023735,
+    "test_macro_precision": 0.7948802963793158,
+    "test_macro_recall": 0.7934282828634064,
+    "test_macro_f1": 0.7932921218244995,
+    "test_weighted_f1": 0.7933271955151683,
+    "test_runtime": 29.4866,
+    "test_samples_per_second": 381.495,
+    "test_steps_per_second": 23.875
+  },
+  "training_and_evaluation_seconds_this_invocation": 5535.381624695845
+}

@@ -1,0 +1,19 @@
+{
+  "task": "SA",
+  "language": "nl",
+  "condition": "original",
+  "seed": 456,
+  "gpu": "Tesla T4",
+  "best_checkpoint": "/content/drive/MyDrive/translation_paper/runs/classification_v3/SA/nl/original/seed_456/checkpoints/checkpoint-1000",
+  "test_metrics": {
+    "test_loss": 0.2231411337852478,
+    "test_accuracy": 0.9154279856483855,
+    "test_macro_precision": 0.9158554277664472,
+    "test_macro_recall": 0.9159735001840266,
+    "test_macro_f1": 0.9154271857796086,
+    "test_weighted_f1": 0.9154339846642116,
+    "test_runtime": 64.041,
+    "test_samples_per_second": 30.465,
+    "test_steps_per_second": 1.905
+  }
+}

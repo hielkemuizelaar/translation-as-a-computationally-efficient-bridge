@@ -1,0 +1,25 @@
+{
+  "task": "HSD",
+  "language": "nl",
+  "condition": "original",
+  "seed": 123,
+  "gpu": "GRID V100S-32Q",
+  "training": {
+    "best_model": "<SHARK_HOME>/giulia-translation/runs/dutch_hsd_paired_grouped_training_v1/HSD/nl/original/seed_123/selected_model",
+    "best_step": 189,
+    "best_validation_loss": 0.32189491391181946,
+    "global_step": 945
+  },
+  "test_metrics": {
+    "test_loss": 0.3410121202468872,
+    "test_accuracy": 0.8474114441416893,
+    "test_macro_precision": 0.8147555388188037,
+    "test_macro_recall": 0.8645946928389676,
+    "test_macro_f1": 0.82880181260829,
+    "test_weighted_f1": 0.852948194019395,
+    "test_runtime": 0.887,
+    "test_samples_per_second": 413.745,
+    "test_steps_per_second": 25.93
+  },
+  "training_and_evaluation_seconds_this_invocation": 137.83235567901284
+}

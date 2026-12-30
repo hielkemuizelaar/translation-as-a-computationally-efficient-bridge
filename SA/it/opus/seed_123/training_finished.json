@@ -1,0 +1,6 @@
+{
+  "best_model": "<SHARK_HOME>/giulia-translation/runs/italian_sa_paired_filtered_training_v1/SA/it/opus/seed_123/selected_model",
+  "best_step": 8000,
+  "best_validation_loss": 0.5975995659828186,
+  "global_step": 40510
+}

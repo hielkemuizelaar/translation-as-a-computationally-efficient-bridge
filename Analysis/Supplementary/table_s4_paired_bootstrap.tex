@@ -1,0 +1,34 @@
+% Requires booktabs in the preamble.
+\begin{table*}[!t]
+\centering
+\scriptsize
+\caption{Paired differences in mean macro-F1 on the shared test sets, in percentage points, with pointwise 95\% percentile bootstrap confidence intervals. Positive values favour the first condition in each contrast. Bold estimates indicate intervals that exclude zero; intervals were not adjusted for multiple comparisons. Intervals reflect test-set sampling uncertainty conditional on models trained with seeds 42, 123, and 456. They do not quantify variation over new training runs.}
+\label{tab:s4-paired-bootstrap}
+\begin{tabular}{@{}llrlrccc@{}}
+\toprule
+Task & Language & Test $n$ & Unit & Units & \shortstack{OPUS-MT\\vs. source} & \shortstack{NLLB\\vs. source} & \shortstack{NLLB\\vs. OPUS-MT} \\
+\midrule
+SA & Bulgarian & 897 & Group & 752 & \shortstack{$+1.42$\\$[-1.39, 4.42]$} & \shortstack{$-2.53$\\$[-6.29, 1.09]$} & \shortstack{$\mathbf{-3.95}$\\$[-7.25, -0.78]$} \\
+ & Chinese & 11,099 & Example & 11,099 & \shortstack{$\mathbf{-5.76}$\\$[-6.44, -5.08]$} & \shortstack{$\mathbf{-6.69}$\\$[-7.38, -5.98]$} & \shortstack{$\mathbf{-0.93}$\\$[-1.65, -0.20]$} \\
+ & Dutch & 1,951 & Example & 1,951 & \shortstack{$+0.17$\\$[-0.82, 1.16]$} & \shortstack{$\mathbf{-5.62}$\\$[-7.02, -4.25]$} & \shortstack{$\mathbf{-5.79}$\\$[-7.09, -4.50]$} \\
+ & Italian & 16,060 & Example & 16,060 & \shortstack{$+1.92$\\$[-0.20, 4.02]$} & \shortstack{$\mathbf{-2.59}$\\$[-4.66, -0.51]$} & \shortstack{$\mathbf{-4.52}$\\$[-6.19, -2.77]$} \\
+ & Russian & 8,322 & Example & 8,322 & \shortstack{$\mathbf{-2.10}$\\$[-2.74, -1.44]$} & \shortstack{$\mathbf{-3.88}$\\$[-4.60, -3.15]$} & \shortstack{$\mathbf{-1.79}$\\$[-2.52, -1.09]$} \\
+\addlinespace
+HSD & Bulgarian & 15,149 & Example & 15,149 & \shortstack{$+0.68$\\$[-1.63, 2.94]$} & \shortstack{$\mathbf{-3.09}$\\$[-5.60, -0.63]$} & \shortstack{$\mathbf{-3.77}$\\$[-6.43, -1.08]$} \\
+ & Chinese & 5,163 & Example & 5,163 & \shortstack{$\mathbf{-4.58}$\\$[-5.37, -3.77]$} & \shortstack{$\mathbf{-5.44}$\\$[-6.29, -4.61]$} & \shortstack{$-0.86$\\$[-1.74, 0.04]$} \\
+ & Dutch & 366 & Group & 16 & \shortstack{$-0.37$\\$[-5.41, 8.41]$} & \shortstack{$+0.73$\\$[-7.87, 8.71]$} & \shortstack{$+1.10$\\$[-6.81, 5.54]$} \\
+ & Italian & 851 & Example & 851 & \shortstack{$-1.47$\\$[-3.37, 0.37]$} & \shortstack{$\mathbf{-2.47}$\\$[-4.69, -0.22]$} & \shortstack{$-1.00$\\$[-3.03, 0.96]$} \\
+ & Russian & 1,514 & Example & 1,514 & \shortstack{$\mathbf{-6.04}$\\$[-7.58, -4.52]$} & \shortstack{$\mathbf{-5.13}$\\$[-6.75, -3.59]$} & \shortstack{$+0.91$\\$[-0.61, 2.42]$} \\
+\addlinespace
+NLI & Bulgarian & 39,885 & Example & 39,885 & \shortstack{$\mathbf{-0.46}$\\$[-0.74, -0.18]$} & \shortstack{$\mathbf{-1.22}$\\$[-1.52, -0.93]$} & \shortstack{$\mathbf{-0.76}$\\$[-1.02, -0.50]$} \\
+ & Chinese & 39,708 & Example & 39,708 & \shortstack{$\mathbf{-2.77}$\\$[-3.08, -2.44]$} & \shortstack{$\mathbf{-4.49}$\\$[-4.85, -4.15]$} & \shortstack{$\mathbf{-1.73}$\\$[-2.07, -1.38]$} \\
+ & Dutch & 985 & Group & 970 & \shortstack{$-1.17$\\$[-2.99, 0.66]$} & \shortstack{$\mathbf{-1.97}$\\$[-3.88, -0.08]$} & \shortstack{$-0.80$\\$[-2.37, 0.79]$} \\
+ & Italian & 3,480 & Example & 3,480 & \shortstack{$\mathbf{+1.43}$\\$[0.23, 2.67]$} & \shortstack{$\mathbf{+2.25}$\\$[1.00, 3.51]$} & \shortstack{$+0.82$\\$[-0.14, 1.82]$} \\
+ & Russian & 39,843 & Example & 39,843 & \shortstack{$\mathbf{-0.94}$\\$[-1.25, -0.63]$} & \shortstack{$\mathbf{-1.14}$\\$[-1.46, -0.83]$} & \shortstack{$-0.20$\\$[-0.47, 0.08]$} \\
+\bottomrule
+\end{tabular}
+\par\medskip
+\begin{minipage}{0.95\textwidth}\footnotesize
+Each replicate samples the number of examples or groups shown under Units, with replacement. All examples in a sampled group are included. The same draw is used across conditions and the three fixed seeds. Intervals use the 2.5th and 97.5th percentiles of 10,000 replicates (bootstrap random seed: 2026). Group identifiers are \texttt{group\_id} for Bulgarian SA and Dutch NLI and \texttt{paired\_group\_id} for Dutch HSD.
+\end{minipage}
+\end{table*}

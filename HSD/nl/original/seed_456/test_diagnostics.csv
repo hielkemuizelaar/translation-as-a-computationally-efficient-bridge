@@ -1,0 +1,36 @@
+dimension,value,rows,groups,accuracy
+functionality,counter_quote_nh,7,1,1.0
+functionality,counter_ref_nh,14,2,1.0
+functionality,derog_dehum_h,21,3,1.0
+functionality,derog_impl_h,14,2,1.0
+functionality,derog_neg_attrib_h,14,2,1.0
+functionality,derog_neg_emote_h,21,2,0.47619047619047616
+functionality,ident_neutral_nh,14,2,0.7857142857142857
+functionality,ident_pos_nh,28,4,1.0
+functionality,negate_neg_nh,7,1,1.0
+functionality,negate_pos_h,14,2,0.0
+functionality,phrase_opinion_h,7,1,1.0
+functionality,phrase_question_h,14,2,0.5714285714285714
+functionality,profanity_h,14,2,1.0
+functionality,profanity_nh,10,2,1.0
+functionality,ref_subs_clause_h,14,2,0.5
+functionality,ref_subs_sent_h,14,2,0.9285714285714286
+functionality,slur_h,17,1,0.8235294117647058
+functionality,spell_char_del_h,7,1,1.0
+functionality,spell_char_swap_h,21,3,1.0
+functionality,spell_leet_h,21,3,1.0
+functionality,spell_space_add_h,21,3,1.0
+functionality,spell_space_del_h,7,1,1.0
+functionality,target_group_nh,8,7,0.75
+functionality,target_indiv_nh,8,7,0.875
+functionality,target_obj_nh,9,7,0.6666666666666666
+functionality,threat_dir_h,14,2,0.35714285714285715
+functionality,threat_norm_h,7,1,0.0
+target_ident,,35,13,0.8285714285714286
+target_ident,Muslims,47,16,0.8297872340425532
+target_ident,black people,48,16,0.875
+target_ident,disabled people,48,16,0.8541666666666666
+target_ident,gay people,48,16,0.7916666666666666
+target_ident,immigrants,47,16,0.7659574468085106
+target_ident,trans people,46,16,0.8043478260869565
+target_ident,women,48,16,0.7916666666666666

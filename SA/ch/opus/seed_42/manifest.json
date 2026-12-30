@@ -1,0 +1,63 @@
+{
+  "protocol": "chinese_sa_markerless_paired_training_v1",
+  "task": "SA",
+  "language": "ch",
+  "condition": "opus",
+  "model": "google-bert/bert-base-uncased",
+  "model_revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+  "seed": 42,
+  "file_sha256": {
+    "train": "ba77a0c8abcf1a760e0559ef017ab5ba56ceb56bda5174a47a6d5ffba9aba5f3",
+    "validation": "935d8519d1b2afd40e21572b24008e1d9408c486f4b9a6c2a345dcd7f7dce20e",
+    "test": "d3a313cd537867ef4ab996979f748bf2457a73f704f2014516fd86741a89fcac"
+  },
+  "text_column": "translated_text",
+  "preparation_sha256": "4b2b6ee5cd576210072595fe49c9b60129f8dcced3f8fd90b27781b1fe869fc2",
+  "script_sha256": "eaec7963898f51701371c3557456fe441fb12f8eb1dbc395ace45e98d34efeac",
+  "class_weighting": "balanced_train_only",
+  "ablation": "bracket_markers_removed_before_translation",
+  "label_names": [
+    "label_0",
+    "label_1"
+  ],
+  "class_weights": [
+    0.9958464503288269,
+    1.0041884183883667
+  ],
+  "versions": {
+    "torch": "2.6.0+cu118",
+    "transformers": "4.57.1",
+    "datasets": "3.6.0",
+    "accelerate": "1.10.1",
+    "tokenizers": "0.22.1",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "huggingface-hub": "0.36.2"
+  },
+  "max_length": 512,
+  "padding": "longest_per_batch",
+  "settings": {
+    "learning_rate": 1e-05,
+    "num_train_epochs": 5,
+    "per_device_train_batch_size": 16,
+    "per_device_eval_batch_size": 16,
+    "weight_decay": 0.05,
+    "eval_steps": 500,
+    "logging_steps": 50,
+    "metric_for_best_model": "eval_loss",
+    "greater_is_better": false,
+    "fp16": false,
+    "bf16": false,
+    "seed": 42,
+    "data_seed": 42,
+    "gradient_accumulation_steps": 1,
+    "optim": "adamw_torch",
+    "lr_scheduler_type": "linear",
+    "warmup_steps": 0,
+    "max_grad_norm": 1.0,
+    "group_by_length": false
+  },
+  "storage_policy": "best_weights_only_no_training_resume",
+  "source_repo_commit": "fa3bea56a64e97ab60af1379bbd99268f6d03c75"
+}

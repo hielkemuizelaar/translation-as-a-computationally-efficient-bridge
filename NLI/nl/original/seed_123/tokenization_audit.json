@@ -1,0 +1,17 @@
+{
+  "train": {
+    "rows": 7873,
+    "pairs_over_128": 0,
+    "max_pair_tokens": 68
+  },
+  "validation": {
+    "rows": 982,
+    "pairs_over_128": 0,
+    "max_pair_tokens": 61
+  },
+  "test": {
+    "rows": 985,
+    "pairs_over_128": 0,
+    "max_pair_tokens": 53
+  }
+}

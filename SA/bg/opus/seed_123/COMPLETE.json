@@ -1,0 +1,25 @@
+{
+  "task": "SA",
+  "language": "bg",
+  "condition": "opus",
+  "seed": 123,
+  "gpu": "GRID V100S-32Q",
+  "training": {
+    "best_model": "<SHARK_HOME>/giulia-translation/runs/bulgarian_sa_paired_grouped_training_v1/SA/bg/opus/seed_123/selected_model",
+    "best_step": 500,
+    "best_validation_loss": 0.6138469576835632,
+    "global_step": 2245
+  },
+  "test_metrics": {
+    "test_loss": 0.6868748068809509,
+    "test_accuracy": 0.8216276477146043,
+    "test_macro_precision": 0.6684868986254296,
+    "test_macro_recall": 0.7171230158730159,
+    "test_macro_f1": 0.6891411114973865,
+    "test_weighted_f1": 0.8275139895994473,
+    "test_runtime": 1.2469,
+    "test_samples_per_second": 719.395,
+    "test_steps_per_second": 45.714
+  },
+  "training_and_evaluation_seconds_this_invocation": 158.15803860034794
+}

@@ -1,0 +1,11 @@
+{
+  "test_loss": 0.5326048135757446,
+  "test_accuracy": 0.7291647896206865,
+  "test_macro_precision": 0.7316146343321466,
+  "test_macro_recall": 0.7290378165656863,
+  "test_macro_f1": 0.728373641403903,
+  "test_weighted_f1": 0.7284093025088331,
+  "test_runtime": 23.7273,
+  "test_samples_per_second": 467.774,
+  "test_steps_per_second": 29.249
+}

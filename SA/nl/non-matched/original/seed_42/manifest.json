@@ -1,0 +1,56 @@
+{
+  "config": {
+    "task": "SA",
+    "language": "nl",
+    "condition": "original",
+    "seed": 42,
+    "protocol": "classification_v3",
+    "source_repo_commit": "fa3bea56a64e97ab60af1379bbd99268f6d03c75",
+    "model_name": "GroNLP/bert-base-dutch-cased",
+    "model_revision": "main",
+    "data_dir": "/content/drive/MyDrive/translation_paper/data/SA/nl/prepared_v3",
+    "files": {
+      "train": "train.csv",
+      "validation": "validation.csv",
+      "test": "test.csv"
+    },
+    "id_column": "source_id",
+    "text_columns": [
+      "text"
+    ],
+    "label_column": "label",
+    "label_names": [
+      "label_0",
+      "label_1"
+    ],
+    "learning_rate": 1e-05,
+    "epochs": 5,
+    "batch_size": 16,
+    "eval_batch_size": 16,
+    "weight_decay": 0.05,
+    "max_length": 512,
+    "metric_for_best_model": "eval_loss",
+    "greater_is_better": false,
+    "eval_steps": 500,
+    "save_steps": 500,
+    "class_weighting": "none",
+    "fp16": false
+  },
+  "input_sha256": {
+    "train": "be5273c59ac638903eb65c7d36d926e3234520647687239d13573b3585e17e4b",
+    "validation": "999006ef7ce74568320baaf2bd8fc3f3a8a28c95c8b0a5e9c16278064ec6568d",
+    "test": "035731c408c4fcb8f0cbf7e58c5637557b46aa4d95600fa3203578175d70f505"
+  },
+  "model_commit": "aeb2fedfdd322b3a22195f250a43cd59c40832d3",
+  "versions": {
+    "transformers": "4.57.1",
+    "tokenizers": "0.22.1",
+    "accelerate": "1.15.0",
+    "datasets": "4.8.5",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "torch": "2.11.0+cu130",
+    "python": "3.13.15"
+  }
+}

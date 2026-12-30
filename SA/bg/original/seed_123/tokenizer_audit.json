@@ -1,0 +1,30 @@
+{
+  "model": "rmihaylov/bert-base-bg",
+  "revision": "985c9aa785a4573f7d7915f49c0a3a6ff911a110",
+  "original_json_sha256": "f06b53d2fd0174f9e5574ed3be9140c2bb9436772ae78026d7f3bdb97519a62c",
+  "corrected_json_sha256": "f0a60613bb7a3287356bbb6e964b43645c203c866c2649c3d7e796aca09d3544",
+  "removed_added_tokens": [
+    {
+      "id": 119547,
+      "content": "<pad>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 119548,
+      "content": "<unk>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    }
+  ],
+  "vocabulary_size": 119547,
+  "pad_token_id": 0,
+  "unk_token_id": 1,
+  "normalizer_and_segmentation_preserved": true
+}

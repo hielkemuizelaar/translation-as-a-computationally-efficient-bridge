@@ -1,0 +1,36 @@
+# Model weights and training output
+selected_model/
+checkpoint-*/
+checkpoints/
+runs/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+pytorch_model*.bin
+optimizer.bin
+scheduler.bin
+
+# Local environments and caches
+.venv/
+venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
+.cache/
+
+# Local data, archives and per-example predictions
+input data/
+*.zip
+test_predictions*.csv
+discordant_predictions*.csv
+test_logits.npz
+
+# Local input datasets. Keep the data guide in Git.
+/data/*
+!/data/README.md
+
+# Local cluster logs and run locks
+logs/
+.run.lock
+seed_*.lock

@@ -1,0 +1,72 @@
+{
+  "protocol": "bulgarian_hsd_notebook_training_v1",
+  "task": "HSD",
+  "language": "bg",
+  "condition": "original",
+  "model": "rmihaylov/bert-base-bg",
+  "model_revision": "985c9aa785a4573f7d7915f49c0a3a6ff911a110",
+  "seed": 42,
+  "file_sha256": {
+    "train": "3c5fa4c8e09a1bc8947c8cfcb10609429a7cb93e67044532bd4ef6c4cc7370bc",
+    "validation": "9cfdbbfa7c555bea0848eb74241e19788a6a1eedb7d2e8eff02e36f6e18fc193",
+    "test": "279fe9cf9ca2bfa8d0748fc0bd55d87fa9a8b87c0428f35efd570141fe20edc8"
+  },
+  "text_columns": [
+    "text_bg"
+  ],
+  "preparation_sha256": "31ae91c419ec3d0ef324716d07fd58803f4d4ac6df41cbf0c63bb2bdfea4530b",
+  "script_sha256": "1d6ee3246e6f1210e7c3a11e74fb32246ec3ce3bf21bbcafcf070356308ee633",
+  "class_weighting": "balanced_train_only",
+  "translation_policy": "paired_archived_translations_preserved",
+  "tokenizer_policy": "corrected_bg_special_ids",
+  "label_names": [
+    "non-hateful",
+    "hateful"
+  ],
+  "semantic_label_mapping_verified": true,
+  "preparation_label_mapping": {
+    "0": "non-hateful",
+    "1": "hateful"
+  },
+  "class_weights": [
+    0.5091638565063477,
+    27.781055450439453
+  ],
+  "versions": {
+    "torch": "2.6.0+cu118",
+    "transformers": "4.57.1",
+    "datasets": "3.6.0",
+    "accelerate": "1.10.1",
+    "tokenizers": "0.22.1",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "huggingface-hub": "0.36.2"
+  },
+  "max_length": 128,
+  "padding": "max_length",
+  "truncation": "longest_first",
+  "evaluation": "epoch",
+  "settings": {
+    "learning_rate": 1e-05,
+    "num_train_epochs": 5,
+    "per_device_train_batch_size": 16,
+    "per_device_eval_batch_size": 16,
+    "weight_decay": 0.05,
+    "logging_steps": 50,
+    "metric_for_best_model": "eval_loss",
+    "greater_is_better": false,
+    "fp16": false,
+    "bf16": false,
+    "seed": 42,
+    "data_seed": 42,
+    "gradient_accumulation_steps": 1,
+    "optim": "adamw_torch",
+    "lr_scheduler_type": "linear",
+    "warmup_steps": 0,
+    "max_grad_norm": 1.0,
+    "group_by_length": false
+  },
+  "storage_policy": "best_weights_only_no_training_resume",
+  "reference_repo_commit": "fa3bea56a64e97ab60af1379bbd99268f6d03c75"
+}

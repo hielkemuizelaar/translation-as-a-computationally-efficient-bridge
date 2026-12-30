@@ -1,0 +1,62 @@
+{
+  "task": "SA",
+  "condition": "nllb",
+  "language": "ch",
+  "protocol": "SA_NLLB_v1",
+  "model": "google-bert/bert-base-uncased",
+  "model_revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+  "seed": 456,
+  "settings": {
+    "learning_rate": 1e-05,
+    "num_train_epochs": 5,
+    "per_device_train_batch_size": 16,
+    "per_device_eval_batch_size": 16,
+    "weight_decay": 0.05,
+    "eval_steps": 500,
+    "logging_steps": 50,
+    "metric_for_best_model": "eval_loss",
+    "greater_is_better": false,
+    "fp16": false,
+    "bf16": false,
+    "seed": 456,
+    "data_seed": 456,
+    "gradient_accumulation_steps": 1,
+    "optim": "adamw_torch",
+    "lr_scheduler_type": "linear",
+    "warmup_steps": 0,
+    "max_grad_norm": 1.0,
+    "group_by_length": false
+  },
+  "max_length": 512,
+  "padding": "longest_per_batch",
+  "truncation": true,
+  "evaluation": "steps",
+  "reference_status": "matches four available OPUS training scripts; run manifest not checked",
+  "class_weighting": "balanced_train_only",
+  "class_weights": [
+    0.9933550953865051,
+    1.0067343711853027
+  ],
+  "label_names": [
+    "label_0",
+    "label_1"
+  ],
+  "versions": {
+    "torch": "2.6.0+cu118",
+    "transformers": "4.57.1",
+    "datasets": "3.6.0",
+    "accelerate": "1.10.1",
+    "tokenizers": "0.22.1",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "huggingface-hub": "0.36.2"
+  },
+  "text_columns": [
+    "text_en_nllb"
+  ],
+  "requested_model_revision": "main",
+  "input_manifest_sha256": "2053020db697a6b35b78ba1c6ca8d792d0cd28d1373c48073d4612e2cf16c538",
+  "opus_manifest_sha256": null,
+  "script_sha256": "f8119132192b8f3dac9ff61df8d54c86489fd016f1056d636fd5759e624a6f68"
+}

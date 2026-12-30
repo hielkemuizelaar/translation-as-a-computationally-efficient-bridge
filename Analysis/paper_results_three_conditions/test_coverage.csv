@@ -1,0 +1,16 @@
+﻿task,language,original_test_n,opus_test_n,nllb_test_n,shared_test_n,bootstrap_unit,bootstrap_units
+SA,bg,897,897,897,897,group_id,752
+SA,ch,11249,11249,11099,11099,source_id,11099
+SA,it,16079,16079,16060,16060,source_id,16060
+SA,nl,1951,1951,1951,1951,source_id,1951
+SA,ru,8332,8332,8322,8322,source_id,8322
+HSD,bg,15268,15268,15149,15149,source_id,15149
+HSD,ch,5200,5200,5163,5163,source_id,5163
+HSD,it,852,852,851,851,source_id,851
+HSD,nl,367,367,366,366,paired_group_id,16
+HSD,ru,1526,1526,1514,1514,source_id,1514
+NLI,bg,39911,39911,39885,39885,source_id,39885
+NLI,ch,39806,39806,39708,39708,source_id,39708
+NLI,it,3480,3480,3480,3480,source_id,3480
+NLI,nl,985,985,985,985,group_id,970
+NLI,ru,39890,39890,39843,39843,source_id,39843

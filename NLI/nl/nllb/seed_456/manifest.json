@@ -1,0 +1,61 @@
+{
+  "task": "NLI",
+  "condition": "nllb",
+  "language": "nl",
+  "protocol": "NLI_NLLB_v2",
+  "model": "google-bert/bert-base-uncased",
+  "model_revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+  "seed": 456,
+  "settings": {
+    "learning_rate": 1e-05,
+    "num_train_epochs": 5,
+    "per_device_train_batch_size": 16,
+    "per_device_eval_batch_size": 16,
+    "weight_decay": 0.05,
+    "logging_steps": 50,
+    "metric_for_best_model": "eval_loss",
+    "greater_is_better": false,
+    "fp16": false,
+    "bf16": false,
+    "seed": 456,
+    "data_seed": 456,
+    "gradient_accumulation_steps": 1,
+    "optim": "adamw_torch",
+    "lr_scheduler_type": "linear",
+    "warmup_steps": 0,
+    "max_grad_norm": 1.0,
+    "group_by_length": false
+  },
+  "max_length": 128,
+  "padding": "max_length",
+  "truncation": "longest_first",
+  "class_weighting": "balanced_train_only",
+  "class_weights": [
+    2.304795503616333,
+    0.5853695273399353,
+    1.165773868560791
+  ],
+  "label_names": [
+    "contradiction",
+    "neutral",
+    "entailment"
+  ],
+  "versions": {
+    "torch": "2.6.0+cu118",
+    "transformers": "4.57.1",
+    "datasets": "3.6.0",
+    "accelerate": "1.10.1",
+    "tokenizers": "0.22.1",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "huggingface-hub": "0.36.2"
+  },
+  "text_columns": [
+    "premise_en_nllb",
+    "hypothesis_en_nllb"
+  ],
+  "requested_model_revision": "main",
+  "input_manifest_sha256": "82513d0d096162f7a46f23dc9d1e805502e0f8a21c4a955500408353699f046d",
+  "script_sha256": "e68b875d72e6b6201aa329f329f9eaf2853bf231849f58bda43b85bc50349df5"
+}

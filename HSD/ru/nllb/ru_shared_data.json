@@ -1,0 +1,8 @@
+{
+  "file_sha256": {
+    "train": "1de4f0e8996458af5ffd97255c7246f760e2bd4d7b40f49b73b4bc37614f5526",
+    "validation": "17b092b207dea182a8010bb87613f4a2776b10d8dd8d779c35f5a2b3fc118ed4",
+    "test": "e34b7117fc3bd3a7f1455f9dbe6dea81ce9fc131b7854dd836cb541528471c49"
+  },
+  "preparation_sha256": "ee309ba2239fb08bdf6afaa039ce69e3e9d6108380e5d08a20e311c22d67896e"
+}

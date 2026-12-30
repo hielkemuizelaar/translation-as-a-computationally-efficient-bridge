@@ -1,0 +1,19 @@
+{
+  "task": "SA",
+  "language": "nl",
+  "condition": "opus",
+  "seed": 42,
+  "gpu": "Tesla T4",
+  "best_checkpoint": "/content/drive/MyDrive/translation_paper/runs/classification_v3/SA/nl/opus/seed_42/checkpoints/checkpoint-500",
+  "test_metrics": {
+    "test_loss": 0.22908224165439606,
+    "test_accuracy": 0.9144028703229113,
+    "test_macro_precision": 0.9143101871801069,
+    "test_macro_recall": 0.9145454545454546,
+    "test_macro_f1": 0.9143737163626233,
+    "test_weighted_f1": 0.9144150178063646,
+    "test_runtime": 71.8048,
+    "test_samples_per_second": 27.171,
+    "test_steps_per_second": 1.699
+  }
+}
